@@ -32,3 +32,43 @@
 #bf_float_btn:active {
     filter: brightness(1.2);
 }
+
+/* 自定义规则 / 测试区 */
+.bilingual-fixer-settings .bf-label {
+    display: block;
+    margin: 6px 0 2px;
+    opacity: 0.8;
+}
+.bilingual-fixer-settings .bf-rule {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 8px 0;
+    padding: 8px;
+    border: 1px solid var(--SmartThemeBorderColor, #666);
+    border-radius: 8px;
+}
+.bilingual-fixer-settings .bf-rule-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.bilingual-fixer-settings .bf-rule-top .bf-r-name {
+    flex: 1;
+}
+.bilingual-fixer-settings .bf-r-err {
+    color: #e66;
+}
+.bilingual-fixer-settings textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+.bilingual-fixer-settings .bf-test-out {
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 6px 0 0;
+    padding: 8px;
+    border-radius: 8px;
+    background: rgba(127, 127, 127, 0.15);
+    font-size: 0.9em;
+}
