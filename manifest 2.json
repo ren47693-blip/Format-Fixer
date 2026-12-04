@@ -1,0 +1,12 @@
+{
+    "display_name": "Bilingual Format Fixer 双语格式修正",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "YOUR_GITHUB_NAME",
+    "version": "1.1.0",
+    "homePage": "https://github.com/YOUR_GITHUB_NAME/SillyTavern-Bilingual-Fixer",
+    "auto_update": true
+}
